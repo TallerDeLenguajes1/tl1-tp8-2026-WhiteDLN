@@ -11,8 +11,33 @@ CrearTareas(Tareas, CantidadTareas);
 MostrarTareas(Tareas);
 
 List<Tarea> TareasRealizadas = new List<Tarea>();
-
-int continuar = 1;
+int seleccion = 1;
+do
+{
+    Console.WriteLine("Seleccione que accion desea realizar: (2:Buscar Descripcion de tarea, 1: Mover tarea a lista de tareas realizadas, 0: Finalizar)");
+    if (int.TryParse(Console.ReadLine(), out seleccion))
+    {
+        switch (seleccion)
+        {
+            case 2:
+                Console.WriteLine("Ingrese la descripción de la tarea a buscar:");
+                string descripcionBuscada = Console.ReadLine();
+                var tareasEncontradas = Tareas.Where(t => t.Descripcion.Contains(descripcionBuscada, StringComparison.OrdinalIgnoreCase)).ToList();
+                if (tareasEncontradas.Any())
+                {
+                    Console.WriteLine("Tareas encontradas:");
+                    foreach (var tarea in tareasEncontradas)
+                    {
+                        Console.WriteLine($"ID: {tarea.TareaID}, Descripción: {tarea.Descripcion}, Duración: {tarea.duracion} horas");
+                    }
+                }
+                else
+                {
+                    Console.WriteLine("No se encontraron tareas con esa descripción.");
+                }
+                break;
+            case 1:
+                int continuar = 1;
 do
 {
     Console.WriteLine("¿Desea mover una tarea a lista de tareas realizadas? (1: Sí, 0: No)");
@@ -39,6 +64,21 @@ do
         }
     }
 }while(continuar == 1);
+                break;
+            case 0:
+                Console.WriteLine("Finalizando programa.");
+                break;
+            default:
+                Console.WriteLine("Opción no válida. Por favor, seleccione 2, 1 o 0.");
+                break;
+        }
+    }
+    else
+    {
+        Console.WriteLine("Entrada inválida. Por favor, ingrese un número.");
+    }
+}while(seleccion == 1);
+
 
 MostrarTareas(Tareas);
 MostrarTareasRealizadas(TareasRealizadas);
