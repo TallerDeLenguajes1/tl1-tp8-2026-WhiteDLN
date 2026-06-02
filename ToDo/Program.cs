@@ -5,20 +5,10 @@ int CantidadTareas = random.Next(1, 10);
 List<Tarea> Tareas = new List<Tarea>();
 
 Console.WriteLine($"Se van a crear {CantidadTareas} tareas.");
-for (int i = 0; i < CantidadTareas; i++)
-{
-    Tarea tarea = new Tarea();
-    tarea.TareaID = i + 1;
-    tarea.Descripcion = $"Tarea {tarea.TareaID}";
-    tarea.Duracion = random.Next(1, 8);
-    Tareas.Add(tarea);
-}
 
-Console.WriteLine("Tareas creadas:");
-foreach (var tarea in Tareas)
-{
-    Console.WriteLine($"ID: {tarea.TareaID}, Descripción: {tarea.Descripcion}, Duración: {tarea.Duracion} horas");
-}
+CrearTareas(Tareas, CantidadTareas);
+
+MostrarTareas(Tareas);
 
 List<Tarea> TareasRealizadas = new List<Tarea>();
 
@@ -50,8 +40,36 @@ do
     }
 }while(continuar == 1);
 
-Console.WriteLine("Tareas restantes:");
-foreach (var tarea in Tareas)
+MostrarTareas(Tareas);
+MostrarTareasRealizadas(TareasRealizadas);
+
+static void CrearTareas(List<Tarea> tareas, int cantidad)
 {
-    Console.WriteLine($"ID: {tarea.TareaID}, Descripción: {tarea.Descripcion}, Duración: {tarea.Duracion} horas");
+    Random random = new Random();
+    for (int i = 0; i < cantidad; i++)
+    {
+        Tarea tarea = new Tarea();
+        tarea.TareaID = i + 1;
+        tarea.Descripcion = $"Tarea {tarea.TareaID}";
+        tarea.duracion = random.Next(1, 8);
+        tareas.Add(tarea);
+    }
+}
+
+void MostrarTareas(List<Tarea> tareas)
+{
+    Console.WriteLine("Tareas creadas:");
+    foreach (var tarea in tareas)
+    {
+        Console.WriteLine($"ID: {tarea.TareaID}, Descripción: {tarea.Descripcion}, Duración: {tarea.duracion} horas");
+    }
+}
+
+void MostrarTareasRealizadas(List<Tarea> tareasRealizadas)
+{
+    Console.WriteLine("Tareas realizadas:");
+    foreach (var tarea in tareasRealizadas)
+    {
+        Console.WriteLine($"ID: {tarea.TareaID}, Descripción: {tarea.Descripcion}, Duración: {tarea.duracion} horas");
+    }
 }

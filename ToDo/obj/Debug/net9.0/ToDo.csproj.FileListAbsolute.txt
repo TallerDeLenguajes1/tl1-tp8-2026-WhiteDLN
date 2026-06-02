@@ -1,0 +1,15 @@
+C:\Repos\tl1-tp8-2026-WhiteDLN\ToDo\obj\Debug\net9.0\ToDo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Repos\tl1-tp8-2026-WhiteDLN\ToDo\obj\Debug\net9.0\ToDo.AssemblyInfoInputs.cache
+C:\Repos\tl1-tp8-2026-WhiteDLN\ToDo\obj\Debug\net9.0\ToDo.AssemblyInfo.cs
+C:\Repos\tl1-tp8-2026-WhiteDLN\ToDo\obj\Debug\net9.0\ToDo.csproj.CoreCompileInputs.cache
+C:\Repos\tl1-tp8-2026-WhiteDLN\ToDo\obj\Debug\net9.0\ToDo.sourcelink.json
+C:\Repos\tl1-tp8-2026-WhiteDLN\ToDo\bin\Debug\net9.0\ToDo.exe
+C:\Repos\tl1-tp8-2026-WhiteDLN\ToDo\bin\Debug\net9.0\ToDo.deps.json
+C:\Repos\tl1-tp8-2026-WhiteDLN\ToDo\bin\Debug\net9.0\ToDo.runtimeconfig.json
+C:\Repos\tl1-tp8-2026-WhiteDLN\ToDo\bin\Debug\net9.0\ToDo.dll
+C:\Repos\tl1-tp8-2026-WhiteDLN\ToDo\bin\Debug\net9.0\ToDo.pdb
+C:\Repos\tl1-tp8-2026-WhiteDLN\ToDo\obj\Debug\net9.0\ToDo.dll
+C:\Repos\tl1-tp8-2026-WhiteDLN\ToDo\obj\Debug\net9.0\refint\ToDo.dll
+C:\Repos\tl1-tp8-2026-WhiteDLN\ToDo\obj\Debug\net9.0\ToDo.pdb
+C:\Repos\tl1-tp8-2026-WhiteDLN\ToDo\obj\Debug\net9.0\ToDo.genruntimeconfig.cache
+C:\Repos\tl1-tp8-2026-WhiteDLN\ToDo\obj\Debug\net9.0\ref\ToDo.dll
